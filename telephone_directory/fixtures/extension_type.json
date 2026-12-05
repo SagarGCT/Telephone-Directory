@@ -1,0 +1,56 @@
+[
+ {
+  "display_order": 0,
+  "docstatus": 0,
+  "doctype": "Extension Type",
+  "extension_type_name": "Emergency",
+  "modified": "2026-12-02 12:40:22.716997",
+  "name": "Emergency",
+  "show_to_public": 1
+ },
+ {
+  "display_order": 1,
+  "docstatus": 0,
+  "doctype": "Extension Type",
+  "extension_type_name": "Head",
+  "modified": "2026-12-02 12:40:22.721372",
+  "name": "Head",
+  "show_to_public": 1
+ },
+ {
+  "display_order": 2,
+  "docstatus": 0,
+  "doctype": "Extension Type",
+  "extension_type_name": "Office",
+  "modified": "2026-12-02 12:40:22.722035",
+  "name": "Office",
+  "show_to_public": 1
+ },
+ {
+  "display_order": 3,
+  "docstatus": 0,
+  "doctype": "Extension Type",
+  "extension_type_name": "Lab",
+  "modified": "2026-12-02 12:40:22.722658",
+  "name": "Lab",
+  "show_to_public": 1
+ },
+ {
+  "display_order": 4,
+  "docstatus": 0,
+  "doctype": "Extension Type",
+  "extension_type_name": "Faculty",
+  "modified": "2026-12-02 12:40:22.723254",
+  "name": "Faculty",
+  "show_to_public": 0
+ },
+ {
+  "display_order": 5,
+  "docstatus": 0,
+  "doctype": "Extension Type",
+  "extension_type_name": "Staff",
+  "modified": "2026-12-02 12:40:22.723860",
+  "name": "Staff",
+  "show_to_public": 0
+ }
+]

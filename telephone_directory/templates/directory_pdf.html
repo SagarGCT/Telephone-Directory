@@ -1,0 +1,37 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<style>
+	@page { size: A4; margin: 14mm 12mm; @bottom-right { content: "Page " counter(page) " of " counter(pages); font-size: 8pt; color: #666; } }
+	body { font-family: sans-serif; font-size: 9pt; color: #1a1a1a; }
+	h1 { font-size: 15pt; margin: 0 0 2px; color: #00695c; }
+	.meta { color: #666; font-size: 8pt; margin-bottom: 10px; }
+	h2 { font-size: 10.5pt; margin: 12px 0 4px; padding: 3px 6px; background: #e0f2f1; color: #004d40; }
+	table { width: 100%; border-collapse: collapse; }
+	td, th { border-bottom: 1px solid #ddd; padding: 3px 5px; text-align: left; vertical-align: top; }
+	th { font-size: 8pt; color: #555; }
+	.extn { font-weight: bold; white-space: nowrap; }
+</style>
+</head>
+<body>
+	<h1>{{ title }}</h1>
+	<div class="meta">Generated {{ generated_on }} · Personal contact details are never included.</div>
+	{% set ns = namespace(node=None) %}
+	{% for ext in extensions %}
+		{% if ext.node != ns.node %}
+			{% if ns.node %}</table>{% endif %}
+			{% set ns.node = ext.node %}
+			<h2>{{ ext.node }}</h2>
+			<table>
+				<tr><th style="width:38%">Name / Title</th><th style="width:12%">Extn</th><th>Other numbers</th></tr>
+		{% endif %}
+		<tr>
+			<td>{{ ext.title }}{% if ext.person_name %}<br><small>{{ ext.person_name }}</small>{% endif %}</td>
+			<td class="extn">{{ ext.extension_no or "" }}</td>
+			<td>{% for value in ext["values"] %}{{ value.label }}: {{ value.value }}{% if not loop.last %} · {% endif %}{% endfor %}</td>
+		</tr>
+	{% endfor %}
+	{% if ns.node %}</table>{% endif %}
+</body>
+</html>

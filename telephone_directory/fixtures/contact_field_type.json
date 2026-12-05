@@ -1,0 +1,80 @@
+[
+ {
+  "display_in_public": 0,
+  "display_order": 2,
+  "docstatus": 0,
+  "doctype": "Contact Field Type",
+  "field_label": "Residence",
+  "google_contact_desc": "Home",
+  "is_mandatory": 0,
+  "is_mobile": 0,
+  "modified": "2026-12-02 12:40:22.728826",
+  "name": "Residence",
+  "official_personal": "Official"
+ },
+ {
+  "display_in_public": 0,
+  "display_order": 3,
+  "docstatus": 0,
+  "doctype": "Contact Field Type",
+  "field_label": "Official Mobile",
+  "google_contact_desc": "Mobile",
+  "is_mandatory": 0,
+  "is_mobile": 1,
+  "modified": "2026-12-02 12:40:22.729564",
+  "name": "Official Mobile",
+  "official_personal": "Official"
+ },
+ {
+  "display_in_public": 0,
+  "display_order": 4,
+  "docstatus": 0,
+  "doctype": "Contact Field Type",
+  "field_label": "Personal Mobile",
+  "google_contact_desc": "Mobile",
+  "is_mandatory": 0,
+  "is_mobile": 1,
+  "modified": "2026-12-02 12:40:22.731706",
+  "name": "Personal Mobile",
+  "official_personal": "Personal"
+ },
+ {
+  "display_in_public": 1,
+  "display_order": 5,
+  "docstatus": 0,
+  "doctype": "Contact Field Type",
+  "field_label": "Email",
+  "google_contact_desc": "Email",
+  "is_mandatory": 0,
+  "is_mobile": 0,
+  "modified": "2026-12-02 12:40:22.732333",
+  "name": "Email",
+  "official_personal": "Official"
+ },
+ {
+  "display_in_public": 1,
+  "display_order": 6,
+  "docstatus": 0,
+  "doctype": "Contact Field Type",
+  "field_label": "Fax",
+  "google_contact_desc": "Other",
+  "is_mandatory": 0,
+  "is_mobile": 0,
+  "modified": "2026-12-02 12:40:22.732976",
+  "name": "Fax",
+  "official_personal": "Official"
+ },
+ {
+  "display_in_public": 1,
+  "display_order": 1,
+  "docstatus": 0,
+  "doctype": "Contact Field Type",
+  "field_label": "Office Direct",
+  "google_contact_desc": "Work",
+  "is_mandatory": 0,
+  "is_mobile": 0,
+  "modified": "2026-12-02 12:40:22.725120",
+  "name": "Office Direct",
+  "official_personal": "Official"
+ }
+]

@@ -1,0 +1,61 @@
+[
+ {
+  "allowed_roles": [],
+  "description": null,
+  "docstatus": 0,
+  "doctype": "Feedback Type",
+  "feedback_type_name": "Wrong number",
+  "modified": "2026-12-02 12:40:23.072949",
+  "name": "Wrong number"
+ },
+ {
+  "allowed_roles": [],
+  "description": null,
+  "docstatus": 0,
+  "doctype": "Feedback Type",
+  "feedback_type_name": "Wrong name or designation",
+  "modified": "2026-12-02 12:40:23.077962",
+  "name": "Wrong name or designation"
+ },
+ {
+  "allowed_roles": [],
+  "description": null,
+  "docstatus": 0,
+  "doctype": "Feedback Type",
+  "feedback_type_name": "Other correction",
+  "modified": "2026-12-02 12:40:23.079210",
+  "name": "Other correction"
+ },
+ {
+  "allowed_roles": [
+   {
+    "role": "Department Manager"
+   },
+   {
+    "role": "Telephone Admin"
+   }
+  ],
+  "description": "New extension entry for my department",
+  "docstatus": 0,
+  "doctype": "Feedback Type",
+  "feedback_type_name": "Add new entry",
+  "modified": "2026-12-02 12:40:23.080780",
+  "name": "Add new entry"
+ },
+ {
+  "allowed_roles": [
+   {
+    "role": "Department Manager"
+   },
+   {
+    "role": "Telephone Admin"
+   }
+  ],
+  "description": "Entry no longer valid",
+  "docstatus": 0,
+  "doctype": "Feedback Type",
+  "feedback_type_name": "Remove entry",
+  "modified": "2026-12-02 12:40:23.086810",
+  "name": "Remove entry"
+ }
+]

@@ -53,6 +53,8 @@ app_license = "mit"
 
 # include js in doctype views
 # doctype_js = {"doctype" : "public/js/doctype.js"}
+# User form: Employee Code picked from the IITB directory API (office or employee).
+doctype_js = {"User": "public/js/user.js"}
 # doctype_list_js = {"doctype" : "public/js/doctype_list.js"}
 # doctype_kanban_js = {"doctype" : "public/js/doctype_kanban.js"}
 # doctype_tree_js = {"doctype" : "public/js/doctype_tree.js"}
@@ -279,3 +281,36 @@ app_license = "mit"
 # List of apps whose translatable strings should be excluded from this app's translations.
 # ignore_translatable_strings_from = []
 
+
+# Directory cache: any change to directory data clears the shared snapshot
+# (replaces the legacy "Refresh Masters" page).
+_clear_directory_cache = {
+	"on_update": "telephone_directory.directory_cache.clear",
+	"on_trash": "telephone_directory.directory_cache.clear",
+	"after_rename": "telephone_directory.directory_cache.clear",
+}
+
+doc_events = {
+	"Directory Node": _clear_directory_cache,
+	"Phone Extension": _clear_directory_cache,
+	"Extension Type": _clear_directory_cache,
+	"Contact Field Type": _clear_directory_cache,
+	# Office account / employee picked from the IITB API: role and scope follow automatically.
+	"User": {
+		"validate": "telephone_directory.iitb_api.user_validate",
+		"on_update": "telephone_directory.iitb_api.user_on_update",
+	},
+}
+
+# Shipped with the app and created on every install / migrate.
+fixtures = [
+	{
+		"dt": "Role",
+		"filters": [["name", "in", ["Telephone Admin", "Department Manager", "Directory Employee", "Directory Office User", "API Consumer"]]],
+	},
+	"Extension Type",
+	"Contact Field Type",
+	"Feedback Type",
+	# User.employee_code (links a login to its extensions for "My details")
+	{"dt": "Custom Field", "filters": [["module", "=", "Telephone Directory"]]},
+]

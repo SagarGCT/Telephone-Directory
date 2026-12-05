@@ -1,0 +1,93 @@
+{
+ "actions": [],
+ "allow_bulk_edit": 1,
+ "allow_rename": 1,
+ "creation": "2026-12-02 12:36:59.739238",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "contact_field_type",
+  "value",
+  "official_personal",
+  "display_in_public",
+  "owner_employee",
+  "valid_from",
+  "valid_to",
+  "remarks"
+ ],
+ "fields": [
+  {
+   "columns": 2,
+   "fieldname": "contact_field_type",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Contact Field Type",
+   "options": "Contact Field Type",
+   "reqd": 1
+  },
+  {
+   "columns": 3,
+   "fieldname": "value",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Value",
+   "reqd": 1
+  },
+  {
+   "fetch_from": "contact_field_type.official_personal",
+   "fieldname": "official_personal",
+   "fieldtype": "Data",
+   "label": "Official / Personal",
+   "read_only": 1
+  },
+  {
+   "columns": 1,
+   "default": "0",
+   "fetch_from": "contact_field_type.display_in_public",
+   "fetch_if_empty": 1,
+   "fieldname": "display_in_public",
+   "fieldtype": "Check",
+   "in_list_view": 1,
+   "label": "Display in Public"
+  },
+  {
+   "columns": 2,
+   "fieldname": "owner_employee",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Owner Employee Code"
+  },
+  {
+   "fieldname": "valid_from",
+   "fieldtype": "Date",
+   "label": "Valid From"
+  },
+  {
+   "fieldname": "valid_to",
+   "fieldtype": "Date",
+   "label": "Valid To"
+  },
+  {
+   "fieldname": "remarks",
+   "fieldtype": "Small Text",
+   "label": "Remarks"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "istable": 1,
+ "link_display_mode": "Search",
+ "links": [],
+ "modified": "2026-12-02 12:36:59.739238",
+ "modified_by": "Administrator",
+ "module": "Telephone Directory",
+ "name": "Extension Value",
+ "owner": "Administrator",
+ "permissions": [],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": []
+}
